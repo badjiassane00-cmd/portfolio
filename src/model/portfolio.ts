@@ -71,7 +71,7 @@ export const technologyGroups: TechnologyGroup[] = [
 
 export const projects: Project[] = [
   {
-    name: 'NetSchool', type: 'Plateforme scolaire', category: 'web', visual: 'netschool',
+    name: 'NetSchool', type: 'Plateforme scolaire', category: 'web', visual: 'netschool', image: '/assets/projects/netschool.webp',
     description: 'Projet Web déployé sous le nom NetSchool. Consultez la démonstration pour découvrir son interface et son périmètre.',
     context: 'NetSchool est un projet Web autour du domaine scolaire, accessible depuis une démonstration en ligne.',
     contribution: 'Développement et mise en ligne du projet NetSchool.',
