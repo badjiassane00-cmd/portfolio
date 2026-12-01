@@ -17,6 +17,13 @@ const strings: Record<string, string> = {
 };
 
 export const projectCopy: Record<string, { type: string; description: string; context: string; contribution: string; focus: string[]; architecture?: string }> = {
+  NetSchool: {
+    type: 'School platform',
+    description: 'A web project deployed as NetSchool. Visit the demo to explore its interface and scope.',
+    context: 'NetSchool is a web project in the education domain, available as an online demo.',
+    contribution: 'Development and deployment of the NetSchool project.',
+    focus: ['Available online', 'Explore its interface and features in the demo'],
+  },
   CampusRoom: {
     type: 'University room booking',
     description: 'A university booking app that brings room listings and requests together, checking availability before a reservation is saved.',

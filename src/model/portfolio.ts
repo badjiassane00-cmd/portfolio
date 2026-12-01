@@ -25,7 +25,7 @@ export interface Project {
   image?: string;
   url?: string;
   repository?: string;
-  visual: 'terra' | 'patrimoine' | 'prestalink' | 'campusroom';
+  visual: 'terra' | 'patrimoine' | 'prestalink' | 'campusroom' | 'netschool';
 }
 
 export const technologyGroups: TechnologyGroup[] = [
@@ -70,6 +70,16 @@ export const technologyGroups: TechnologyGroup[] = [
 ];
 
 export const projects: Project[] = [
+  {
+    name: 'NetSchool', type: 'Plateforme scolaire', category: 'web', visual: 'netschool',
+    description: 'Projet Web déployé sous le nom NetSchool. Consultez la démonstration pour découvrir son interface et son périmètre.',
+    context: 'NetSchool est un projet Web autour du domaine scolaire, accessible depuis une démonstration en ligne.',
+    contribution: 'Développement et mise en ligne du projet NetSchool.',
+    focus: ['Application accessible en ligne', 'Interface et fonctionnalités à découvrir dans la démonstration'],
+    technologies: [],
+    url: 'https://netschool-yy8u.onrender.com/',
+    repository: 'https://github.com/badjiassane00-cmd/Net_School',
+  },
   {
     name: 'CampusRoom', type: 'Réservation de salles universitaires', category: 'fullstack', visual: 'campusroom', image: '/assets/projects/campusroom-screenshot.webp',
     description: 'Application de réservation universitaire qui centralise le catalogue des salles et les demandes, avec vérification des disponibilités avant enregistrement.',
