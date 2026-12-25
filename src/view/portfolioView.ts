@@ -7,16 +7,17 @@ export function renderTechnologyGroups(groups: TechnologyGroup[]): void {
   const root = document.querySelector<HTMLElement>('#technology-groups');
   if (!root) return;
   const english = getLocale() === 'en';
-  const categoryNames: Record<string, string> = { 'Bases de données': 'Databases', 'Outils & environnements': 'Tools & environments' };
-  const levelLabels: Record<'mastered' | 'project' | 'learning', string> = {
+  const categoryNames: Record<string, string> = { 'Bases de données': 'Databases', 'Outils & environnements': 'Tools & environments', Langages: 'Languages' };
+  const levelLabels: Record<'mastered' | 'project' | 'learning' | 'listed', string> = {
     mastered: english ? 'Mastered' : 'Maîtrisées',
     project: english ? 'Used in projects' : 'Utilisées dans des projets',
     learning: english ? 'In learning' : 'En cours d’apprentissage',
+    listed: english ? 'Listed in my CV' : 'Mentionnées dans mon CV',
   };
   const orderedLevels = ['mastered', 'project', 'learning'] as const;
   root.innerHTML = groups.map(({ category, items }, index) => {
     const levelSections = orderedLevels.map((level) => {
-      const matches = items.filter((item) => (item.level ?? 'mastered') === level);
+      const matches = items.filter((item) => (item.level ?? 'listed') === level);
       if (!matches.length) return '';
       return `
         <div class="technology-level">

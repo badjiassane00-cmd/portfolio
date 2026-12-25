@@ -1,4 +1,4 @@
-export type TechnologyStatus = 'mastered' | 'project' | 'learning';
+export type TechnologyStatus = 'mastered' | 'project' | 'learning' | 'listed';
 
 export interface Technology {
   name: string;
@@ -38,6 +38,13 @@ export const technologyGroups: TechnologyGroup[] = [
       { name: 'TypeScript', icon: 'typescript', level: 'project', proof: 'TERRA · Patrimoine' },
       { name: 'Vue.js', icon: 'vuejs', level: 'learning', proof: 'Apprentissage front-end' },
       { name: 'React', icon: 'react', level: 'project', proof: 'Patrimoine' },
+      { name: 'Angular', icon: 'angular', level: 'listed', proof: 'CV' },
+    ],
+  },
+  {
+    category: 'Langages',
+    items: [
+      { name: 'Python', icon: 'python', level: 'listed', proof: 'CV' },
     ],
   },
   {
