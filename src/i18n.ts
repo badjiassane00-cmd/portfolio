@@ -53,7 +53,7 @@ export function setLocale(locale: Locale): void {
     if (translated) node.textContent = text.replace(trimmed, translated);
   }
   const heroTitle = document.querySelector<HTMLElement>('#hero-title');
-  if (heroTitle) heroTitle.innerHTML = locale === 'en' ? 'Assane Badji<br /><span>Full-Stack Developer</span><br /><em>Web & Mobile.</em>' : 'Assane Badji<br /><span>Développeur Full-Stack</span><br /><em>Web & Mobile.</em>';
+  if (heroTitle) heroTitle.innerHTML = 'Assane Badji<br /><span>Full-Stack</span><br /><em>Web & Mobile.</em>';
   document.querySelectorAll<HTMLElement>('[aria-label]').forEach((element) => {
     const value = element.getAttribute('aria-label') ?? '';
     const translated = locale === 'en' ? strings[value] : Object.entries(strings).find(([, english]) => english === value)?.[0];

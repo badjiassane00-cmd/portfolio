@@ -42,12 +42,6 @@ export const technologyGroups: TechnologyGroup[] = [
     ],
   },
   {
-    category: 'Langages',
-    items: [
-      { name: 'Python', icon: 'python', level: 'listed', proof: 'CV' },
-    ],
-  },
-  {
     category: 'Back-end',
     items: [
       { name: 'PHP', icon: 'php', level: 'mastered', proof: 'CampusRoom' },
