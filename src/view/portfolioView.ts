@@ -14,7 +14,7 @@ export function renderTechnologyGroups(groups: TechnologyGroup[]): void {
     learning: english ? 'In learning' : 'En cours d’apprentissage',
     listed: english ? 'Listed in my CV' : 'Mentionnées dans mon CV',
   };
-  const orderedLevels = ['mastered', 'project', 'learning'] as const;
+  const orderedLevels = ['mastered', 'project', 'learning', 'listed'] as const;
   root.innerHTML = groups.map(({ category, items }, index) => {
     const levelSections = orderedLevels.map((level) => {
       const matches = items.filter((item) => (item.level ?? 'listed') === level);
